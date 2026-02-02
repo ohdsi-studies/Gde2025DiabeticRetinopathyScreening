@@ -83,8 +83,20 @@ customCovariateSettings <- FeatureExtraction::createCohortBasedCovariateSettings
 )
 
 covariateSettings <- FeatureExtraction::createDefaultCovariateSettings()
+
+# Case covariates: use FeatureExtraction settings to get baseline demographics
+# This changes attr_fun from getDbDuringCovariateData to getDbDefaultCovariateData
+caseCovariateSettings <- FeatureExtraction::createCovariateSettings(
+  useDemographicsGender = TRUE,
+  useDemographicsAgeGroup = TRUE,
+  useDemographicsRace = TRUE,
+  useDemographicsEthnicity = TRUE,
+  useConditionGroupEraLongTerm = TRUE,
+  useDrugGroupEraLongTerm = TRUE
+)
+
 characterizationModuleSpecifications <- cModuleSettingsCreator$createModuleSpecifications(
-  targetIds = cohortDefinitionSet$cohortId, # NOTE: This is all T/C/I/O
+  targetIds = c(1, 2, 10, 11), # T2DM indication cohorts only
   outcomeIds = oList$outcomeCohortId,
   minPriorObservation = 180,
   dechallengeStopInterval = 0,
@@ -95,7 +107,8 @@ characterizationModuleSpecifications <- cModuleSettingsCreator$createModuleSpeci
   endAnchor = timeAtRisks$endAnchor,
   minCharacterizationMean = 0,
   outcomeWashoutDays = rep(0, nrow(oList)),
-  covariateSettings = list(covariateSettings, customCovariateSettings)
+  covariateSettings = list(covariateSettings, customCovariateSettings),
+  caseCovariateSettings = caseCovariateSettings
 )
 
 

@@ -161,14 +161,14 @@
         "analysis": {
           "timeToEventSettings": [
             {
-              "targetIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetIds": [1, 2, 10, 11],
               "outcomeIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "attr_class": "timeToEventSettings"
             }
           ],
           "dechallengeRechallengeSettings": [
             {
-              "targetCohortDefinitionIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetCohortDefinitionIds": [1, 2, 10, 11],
               "outcomeCohortDefinitionIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "dechallengeStopInterval": 0,
               "dechallengeEvaluationWindow": 0,
@@ -177,7 +177,7 @@
           ],
           "aggregateCovariateSettings": [
             {
-              "targetIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetIds": [1, 2, 10, 11],
               "minPriorObservation": 180,
               "outcomeIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "outcomeWashoutDays": 0,
@@ -251,20 +251,23 @@
               "caseCovariateSettings": {
                 "temporal": false,
                 "temporalSequence": false,
-                "ConditionGroupEraDuring": true,
-                "DrugGroupEraDuring": true,
-                "ProcedureOccurrenceDuring": true,
-                "DeviceExposureDuring": true,
-                "MeasurementDuring": true,
-                "ObservationDuring": true,
-                "VisitConceptCountDuring": true,
+                "DemographicsGender": true,
+                "DemographicsAgeGroup": true,
+                "DemographicsRace": true,
+                "DemographicsEthnicity": true,
+                "ConditionGroupEraLongTerm": true,
+                "DrugGroupEraLongTerm": true,
+                "longTermStartDays": -365,
+                "mediumTermStartDays": -180,
+                "shortTermStartDays": -30,
+                "endDays": 0,
                 "includedCovariateConceptIds": [],
                 "addDescendantsToInclude": false,
                 "excludedCovariateConceptIds": [],
                 "addDescendantsToExclude": false,
                 "includedCovariateIds": [],
                 "attr_class": "covariateSettings",
-                "attr_fun": "Characterization::getDbDuringCovariateData"
+                "attr_fun": "getDbDefaultCovariateData"
               },
               "casePreTargetDuration": 365,
               "casePostOutcomeDuration": 365,
@@ -272,7 +275,7 @@
               "attr_class": "aggregateCovariateSettings"
             },
             {
-              "targetIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetIds": [1, 2, 10, 11],
               "minPriorObservation": 180,
               "outcomeIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "outcomeWashoutDays": 0,
@@ -346,20 +349,23 @@
               "caseCovariateSettings": {
                 "temporal": false,
                 "temporalSequence": false,
-                "ConditionGroupEraDuring": true,
-                "DrugGroupEraDuring": true,
-                "ProcedureOccurrenceDuring": true,
-                "DeviceExposureDuring": true,
-                "MeasurementDuring": true,
-                "ObservationDuring": true,
-                "VisitConceptCountDuring": true,
+                "DemographicsGender": true,
+                "DemographicsAgeGroup": true,
+                "DemographicsRace": true,
+                "DemographicsEthnicity": true,
+                "ConditionGroupEraLongTerm": true,
+                "DrugGroupEraLongTerm": true,
+                "longTermStartDays": -365,
+                "mediumTermStartDays": -180,
+                "shortTermStartDays": -30,
+                "endDays": 0,
                 "includedCovariateConceptIds": [],
                 "addDescendantsToInclude": false,
                 "excludedCovariateConceptIds": [],
                 "addDescendantsToExclude": false,
                 "includedCovariateIds": [],
                 "attr_class": "covariateSettings",
-                "attr_fun": "Characterization::getDbDuringCovariateData"
+                "attr_fun": "getDbDefaultCovariateData"
               },
               "casePreTargetDuration": 365,
               "casePostOutcomeDuration": 365,
@@ -367,7 +373,7 @@
               "attr_class": "aggregateCovariateSettings"
             },
             {
-              "targetIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetIds": [1, 2, 10, 11],
               "minPriorObservation": 180,
               "outcomeIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "outcomeWashoutDays": 0,
@@ -441,20 +447,23 @@
               "caseCovariateSettings": {
                 "temporal": false,
                 "temporalSequence": false,
-                "ConditionGroupEraDuring": true,
-                "DrugGroupEraDuring": true,
-                "ProcedureOccurrenceDuring": true,
-                "DeviceExposureDuring": true,
-                "MeasurementDuring": true,
-                "ObservationDuring": true,
-                "VisitConceptCountDuring": true,
+                "DemographicsGender": true,
+                "DemographicsAgeGroup": true,
+                "DemographicsRace": true,
+                "DemographicsEthnicity": true,
+                "ConditionGroupEraLongTerm": true,
+                "DrugGroupEraLongTerm": true,
+                "longTermStartDays": -365,
+                "mediumTermStartDays": -180,
+                "shortTermStartDays": -30,
+                "endDays": 0,
                 "includedCovariateConceptIds": [],
                 "addDescendantsToInclude": false,
                 "excludedCovariateConceptIds": [],
                 "addDescendantsToExclude": false,
                 "includedCovariateIds": [],
                 "attr_class": "covariateSettings",
-                "attr_fun": "Characterization::getDbDuringCovariateData"
+                "attr_fun": "getDbDefaultCovariateData"
               },
               "casePreTargetDuration": 365,
               "casePostOutcomeDuration": 365,
@@ -462,7 +471,7 @@
               "attr_class": "aggregateCovariateSettings"
             },
             {
-              "targetIds": [1, 2, 10, 11, 100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132, 200],
+              "targetIds": [1, 2, 10, 11],
               "minPriorObservation": 180,
               "outcomeIds": [100, 101, 110, 111, 112, 113, 120, 121, 122, 130, 131, 132],
               "outcomeWashoutDays": 0,
@@ -536,20 +545,23 @@
               "caseCovariateSettings": {
                 "temporal": false,
                 "temporalSequence": false,
-                "ConditionGroupEraDuring": true,
-                "DrugGroupEraDuring": true,
-                "ProcedureOccurrenceDuring": true,
-                "DeviceExposureDuring": true,
-                "MeasurementDuring": true,
-                "ObservationDuring": true,
-                "VisitConceptCountDuring": true,
+                "DemographicsGender": true,
+                "DemographicsAgeGroup": true,
+                "DemographicsRace": true,
+                "DemographicsEthnicity": true,
+                "ConditionGroupEraLongTerm": true,
+                "DrugGroupEraLongTerm": true,
+                "longTermStartDays": -365,
+                "mediumTermStartDays": -180,
+                "shortTermStartDays": -30,
+                "endDays": 0,
                 "includedCovariateConceptIds": [],
                 "addDescendantsToInclude": false,
                 "excludedCovariateConceptIds": [],
                 "addDescendantsToExclude": false,
                 "includedCovariateIds": [],
                 "attr_class": "covariateSettings",
-                "attr_fun": "Characterization::getDbDuringCovariateData"
+                "attr_fun": "getDbDefaultCovariateData"
               },
               "casePreTargetDuration": 365,
               "casePostOutcomeDuration": 365,
